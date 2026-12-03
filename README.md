@@ -7,7 +7,7 @@
 当前版本：**v1.2.0**。
 
 | 平台 | v1.2.0 安装包 |
-| --- | --- | --- |
+| --- | --- |
 | Windows | [下载 EXE](https://github.com/moumouku/fuzzy_pictures-/releases/download/v1.2.0/Foggy-v1.2.0-Windows.exe) |
 | Android 7.0 及以上 | [下载 APK](https://github.com/moumouku/fuzzy_pictures-/releases/download/v1.2.0/Foggy-v1.2.0-Android.apk) |
 
