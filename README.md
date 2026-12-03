@@ -8,8 +8,8 @@
 
 | 平台 | v1.2.0 安装包 | main 中的安装包 |
 | --- | --- | --- |
-| Windows | [下载 EXE](https://github.com/moumouku/fuzzy_pictures-/releases/download/v1.2.0/Foggy-v1.2.0-Windows.exe) | [直接下载 EXE](https://github.com/moumouku/fuzzy_pictures-/raw/refs/heads/main/%E9%9B%BE%E5%9B%BE.exe) |
-| Android 7.0 及以上 | [下载 APK](https://github.com/moumouku/fuzzy_pictures-/releases/download/v1.2.0/Foggy-v1.2.0-Android.apk) | [直接下载 APK](https://github.com/moumouku/fuzzy_pictures-/raw/refs/heads/main/%E9%9B%BE%E5%9B%BE-%E7%9B%B8%E5%86%8C%E7%9B%B4%E8%BE%BE%E7%89%88.apk) |
+| Windows | [下载 EXE](https://github.com/moumouku/fuzzy_pictures-/releases/download/v1.2.0/Foggy-v1.2.0-Windows.exe) |
+| Android 7.0 及以上 | [下载 APK](https://github.com/moumouku/fuzzy_pictures-/releases/download/v1.2.0/Foggy-v1.2.0-Android.apk) |
 
 Windows 下载后运行 EXE，使用系统 Microsoft Edge WebView2 Runtime。Android 下载并安装 APK；保存的图片位于 `DCIM/雾图`，保存后可直接查看图片或打开文件夹。
 
