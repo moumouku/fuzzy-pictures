@@ -1,0 +1,22 @@
+{
+  "name": "foggy-pictures",
+  "private": true,
+  "version": "1.2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "build:apk": "npm run build && python android/build.py",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "heic-to": "1.6.7",
+    "stackblur-canvas": "3.0.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.1"
+  }
+}
